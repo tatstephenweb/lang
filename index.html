@@ -1,128 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>HopeBridge Foundation – Building a Better Future</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,600,700&display=swap" rel="stylesheet">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Google+Sans+Flex&display=swap" rel="stylesheet">
+<title>Hope Bridge Foundation</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;500&family=Roboto:wght@300;400&family=Open+Sans:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
 <style>
-:root{--red:#d62828;--red-d:#b01f1f;--orange:#f58a07;--blue:#1e5bd8;--blue-d:#1647ad;--g:#1e5bd8;--gd:#1647ad;--ink:#000;--mut:#1a1a1a;--line:#e5e7eb;--bg:#fff;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
-*,*::before,*::after{box-sizing:inherit}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Dosis",system-ui,sans-serif;line-height:1.6}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:1160px;margin:0 auto;padding:0 10px}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:#fff;box-shadow:0 1px 0 var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:84px}
-.logo{display:flex;align-items:center;gap:2px;font-size:40px;font-weight:600;letter-spacing:1px;color:#000}
-.logo svg{width:36px;height:44px}
-.links{display:none;gap:32px;font-weight:500}
-.links a:hover{color:var(--red)}
-.right{display:flex;align-items:center;gap:18px}
-.btn{display:inline-block;border:2px solid #000;color:#000;font-weight:600;padding:12px 24px;border-radius:10px;background:#fff;cursor:pointer;font:inherit;font-weight:600;transition:.2s}
-.btn:hover{background:#000;color:#fff}
-.btn.solid{background:var(--red);border-color:var(--red);color:#fff;border-radius:10px}
-.btn.solid:hover{background:var(--red-d);border-color:var(--red-d)}
-.burger{background:none;border:0;padding:6px;cursor:pointer}
-.burger span{display:block;width:34px;height:4px;background:#000;border-radius:3px;margin:6px 0}
-.menu{display:none;flex-direction:column;padding:8px 20px 20px;background:#fff;border-top:1px solid var(--line)}
-.menu.open{display:flex}.menu a{padding:12px 0;font-weight:500;border-bottom:1px solid var(--line)}
-.hero{
- position:relative;background:var(--blue) url("images/hero-community.jpg") center/cover no-repeat;
- text-align:center;padding:110px 0 100px;overflow:hidden;color:#fff;min-height:620px;
- display:flex;align-items:center;
-}
-.hero::before{content:"";position:absolute;inset:0;background:rgba(0,0,0,.55)}
-.hero .wrap{width:100%;position:relative;z-index:1}
-.hero h1 em{color:#fff}
-.hero p{color:rgba(255,255,255,.92)}
-.hero .btn{background:#fff;color:#000;border-color:#fff}
-.hero .btn:hover{background:#000;border-color:#000;color:#fff}
-.hero .btn.solid{background:var(--red);border-color:var(--red);color:#fff}
-.hero .btn.solid:hover{background:var(--red-d);border-color:var(--red-d)}
-
-h1{font-size:clamp(36px,6vw,64px);line-height:1.2;margin:0 0 20px;font-weight:600}
-h1 em{font-style:normal}
-.hero p{font-size:clamp(20px,2.6vw,26px);color:#fff;max-width:760px;margin:0 auto 36px}
-.badge{display:inline-flex;align-items:center;gap:14px;font-size:22px;color:#000;margin-bottom:30px}
-.badge span.b{background:#fff;padding:8px 14px;border-radius:6px;display:flex;align-items:center;gap:8px;font-weight:700;color:#000}
-.ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:20px}
-.art{max-width:760px;margin:20px auto 0;display:block;width:100%}
-section{padding:80px 0}
-h2{font-size:clamp(32px,4.5vw,46px);text-align:center;margin:0 0 14px;font-weight:600;line-height:1.2}
-.sub{text-align:center;color:var(--mut);font-size:20px;max-width:640px;margin:0 auto 48px}
-.grid{display:grid;gap:22px;grid-template-columns:1fr}
-/* Content blocks are intentionally unboxed: no card background, border, or shadow. */
-.card{
- border:0;border-radius:0;padding:22px 10px;background:transparent;
- box-shadow:none;transition:none;
-}
-.card:hover{transform:none;box-shadow:none}
-
-.ic{width:54px;height:54px;border-radius:14px;background:var(--blue);color:#fff;display:grid;place-items:center;margin-bottom:16px}
-
-.ic svg{width:26px;height:26px}
-.card h3{margin:0 0 8px;font-size:22px}.card p{margin:0;color:var(--mut)}
-.video-section{background:var(--blue);color:#fff}
-.video-section h2,.video-section h3,.video-section p,.video-section .sub{color:#fff}
-.video-grid{display:grid;grid-template-columns:1fr;gap:30px;align-items:start}
-.video-item{min-width:0}
-.video-frame{width:100%;aspect-ratio:16/9;display:block;background:#000;border-radius:16px;object-fit:cover}
-.video-item h3{font-size:22px;margin:16px 0 6px}
-.video-item p{margin:0}
-@media(min-width:760px){.video-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.steps{counter-reset:s}
-.step{position:relative;padding-left:70px;margin-bottom:28px}
-.step::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:0;width:48px;height:48px;border-radius:50%;background:#fff;color:#000;display:grid;place-items:center;font-weight:700;font-size:20px}
-.step h3{margin:0 0 4px;font-size:22px}.step p{margin:0;color:var(--mut)}
-#involved.alt{background:var(--red);color:#fff}
-#involved h2,#involved h3,#involved p,#involved .sub{color:#fff}
-.alt{background:#fff}
-.faq{max-width:760px;margin:0 auto}
-.q{border-bottom:1px solid #d9dce1}
-.q button{all:unset;box-sizing:border-box;width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:26px 8px;cursor:pointer;font-size:20px;font-weight:600}
-.q button svg{flex:none;width:34px;height:34px;color:#000;transition:transform .25s}
-.q.open button svg{transform:rotate(45deg)}
-.a{max-height:0;overflow:hidden;transition:max-height .3s;color:var(--mut);padding:0 8px;font-size:18px}
-.q.open .a{padding-bottom:22px}
-.form{max-width:640px;margin:0 auto;display:grid;gap:18px}
-.f{display:flex;border:1px solid var(--line);border-radius:14px;background:#fff;box-shadow:0 6px 20px rgba(0,0,0,.03);overflow:hidden}
-.f i{width:56px;background:#f3f5f8;display:grid;place-items:center;color:#000;border-right:1px solid var(--line)}
-.f i svg{width:20px;height:20px}
-.f input,textarea{flex:1;border:0;outline:0;padding:18px 20px;font:inherit;font-size:18px;color:var(--ink);background:transparent;min-width:0}
-textarea{display:block;width:100%;min-height:180px;resize:vertical}
-.f.t{display:block}
-.f:focus-within{border-color:var(--blue);box-shadow:0 0 0 3px rgba(30,91,216,.2)}
-.form .btn{justify-self:center;font-size:19px;padding:16px 46px}
-.trust{background:var(--orange);text-align:center;padding:90px 0}
-.trust .btn.solid{background:#000;border-color:#000;color:#fff}
-.trust .btn.solid:hover{background:#fff;border-color:#fff;color:#000}
-.trust h2{font-size:clamp(34px,5vw,54px);max-width:520px;margin:0 auto 40px}
-.stats{display:grid;gap:18px;grid-template-columns:repeat(2,1fr);max-width:760px;margin:0 auto}
-.stat{background:transparent;border-radius:0;padding:22px 12px}
-
-.stat b{display:block;font-size:34px;color:#000}.stat span{color:var(--mut)}
-footer{background:#000;color:#fff;padding:50px 0 30px}
-.fg{display:grid;gap:28px}
-footer .logo{color:#fff;font-size:30px}
-footer h4{color:#fff;margin:0 0 10px}footer a{display:block;padding:3px 0}footer a:hover{color:#fff}
-.copy{border-top:1px solid #333;margin-top:34px;padding-top:20px;font-size:15px;text-align:center}
-@media(min-width:760px){
-.grid.c3{grid-template-columns:repeat(3,1fr)}.stats{grid-template-columns:repeat(4,1fr)}.fg{grid-template-columns:2fr 1fr 1fr}
-.links{display:flex}.burger{display:none}.menu{display:none!important}
-.hero{padding-top:110px}.two{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
-}
-.two{display:block}
-@media(min-width:760px){.two{display:grid}}
+:root{--bg:#fff;--text:#444;--head:#02669f;--accent:#2a8bbf;--card:#f4f4f4;--meta:#666;--box-sizing:border-box;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--text);font-family:'Roboto','Helvetica Neue',Arial,sans-serif;font-weight:300}
+.brand{font-family:'Roboto Condensed','Arial Narrow',sans-serif}
+.meta{font-family:'Open Sans',Arial,sans-serif}
+.track{transition:transform .5s ease}
+@media (prefers-reduced-motion:reduce){.track{transition:none}}
+a:focus-visible,button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.dot[aria-current="true"]{background:var(--accent)}
 
 /* ---------- Image slideshow (above hero) ---------- */
-.slideshow{position:relative;width:100%;height:clamp(240px,46vw,540px);overflow:hidden;background:#000;touch-action:pan-y}
+.slideshow{position:relative;width:100%;height:clamp(420px,46vw,540px);overflow:hidden;background:#000;touch-action:pan-y}
 .slide{position:absolute;inset:0;opacity:0;transition:opacity 1s ease;pointer-events:none}
 .slide.on{opacity:1;pointer-events:auto}
 .slide img{width:100%;height:100%;object-fit:cover;display:block}
@@ -133,152 +30,209 @@ footer h4{color:#fff;margin:0 0 10px}footer a{display:block;padding:3px 0}footer
 .ss-dots{position:absolute;left:0;right:0;bottom:14px;z-index:3;display:flex;justify-content:center;gap:8px}
 .ss-dots button{width:11px;height:11px;border-radius:50%;border:0;padding:0;cursor:pointer;background:#fff;opacity:.7;transition:.25s}
 .ss-dots button.on{width:30px;border-radius:8px;background:var(--red);opacity:1}
-@media(max-width:560px){.ss-btn{width:36px;height:36px}.ss-btn svg{width:18px;height:18px}.ss-prev{left:8px}.ss-next{right:8px}}
-@media(prefers-reduced-motion:reduce){.slide{transition:none}}
+
+footer{background:#000;color:#fff;padding:50px 0 30px}
+.fg{display:grid;gap:28px}
+footer .logo{color:#fff;font-size:30px}
+footer h4{color:#fff;margin:0 0 10px}footer a{display:block;padding:3px 0}footer a:hover{color:#fff}
+.copy{border-top:1px solid #333;margin-top:34px;padding-top:20px;font-size:15px;text-align:center}
+
+
+.alt{background:#fff;padding: 10px;}
+.faq{max-width:760px;margin:0 auto}
+.q{border-bottom:1px solid #d9dce1}
+.q button{all:unset;box-sizing:border-box;width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:26px 8px;cursor:pointer;font-size:20px;font-weight:600}
+.q button svg{flex:none;width:34px;height:34px;color:#000;transition:transform .25s}
+.q.open button svg{transform:rotate(45deg)}
+.a{max-height:0;overflow:hidden;transition:max-height .3s;color:var(--mut);padding:0 8px;font-size:18px}
+.q.open .a{padding-bottom:22px}
+.form{max-width:640px;margin:0 auto;display:grid;gap:18px;padding:10px}
+.f{display:flex;border:1px solid #d9dce1;background:#fff;box-shadow:0 6px 20px rgba(0,0,0,.03);overflow:hidden}
+.f i{width:56px;background:#f3f5f8;display:grid;place-items:center;color:#000;border-right:1px solid var(--line)}
+.f i svg{width:20px;height:20px}
+.f input,.f textarea{flex:1;border:0;outline:0;padding:10px 16px;font:inherit;color:var(--ink);background:transparent;min-width:0}
+textarea{display:block;width:100%;min-height:180px;resize:vertical}
+.f.t{display:block}
+.f:focus-within{box-shadow:0 0 0 3px rgba(30,91,216,.2)}
+.form .btn{justify-self:center;font-size:19px;padding:16px 46px}
+.trust .btn.solid{background:#000;border-color:#000;color:#fff}
+
+#about .out{width:50%}
+@media (max-width:720px) {
+  #about .out{width:100%}
+}
 </style>
 </head>
 <body>
-<header>
- <div class="wrap nav">
-  <a href="#top" class="logo" aria-label="HopeBridge home">HopeBridge</a>
-  <nav class="links"><a href="#top">Home</a><a href="#about">About us</a><a href="#features">Our Programs</a><a href="#our-work">Our Videos</a><a href="#stories">Impact Stories</a><a href="#involved">Get Involved</a></nav>
-  <div class="right"><a class="btn" href="#donate">Donate Now</a><button class="burger" id="bg" aria-label="Menu"><span></span><span></span><span></span></button></div>
- </div>
- <div class="menu" id="mn"><a href="#top">Home</a><a href="#about">About us</a><a href="#features">Our Programs</a><a href="#our-work">Our Videos</a><a href="#stories">Impact Stories</a><a href="#involved">Get Involved</a><a href="#contact">Contact</a></div>
+  
+
+<header style="background:var(--head)" class="fixed text-white z-10 w-full">
+  <div class="mx-auto flex max-w-[1400px] items-center justify-between px-4 py-3 md:px-10">
+    <a href="#" class="flex items-center gap-3">
+      <img src="images/hope-bridge-logo.png" class="max-w-[220px]">
+    </a>
+
+    <nav class="hidden items-center gap-7 pb-1 text-xs font-medium lg:flex" aria-label="Main">
+      <a href="#" class="hover:text-sky-200">ABOUT</a>
+      <a href="#" class="hover:text-sky-200">PROGRAMS</a>
+      <a href="#" class="hover:text-sky-200">RESOURCES</a>
+      <a href="#" class="hover:text-sky-200">GET INVOLVED</a>
+      <a href="#" class="text-sky-200 hover:text-white">IMPACT DATA</a>
+    </nav>
+
+    <button id="menuBtn" aria-expanded="false" aria-controls="mobileNav" class="ml-3 flex items-center gap-2 rounded bg-black px-4 py-2 text-base font-normal">
+      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M1 3h14M1 8h14M1 13h14" stroke="#fff" stroke-width="2"/></svg>
+      Menu
+    </button>
+  </div>
+  <nav id="mobileNav" class="hidden border-t border-white/20 bg-black/80 px-4 py-4 text-sm tracking-[0.2em]" aria-label="Menu">
+    <ul class="mx-auto grid max-w-[1400px] gap-3 md:px-6 sm:grid-cols-2 lg:grid-cols-5">
+      <li><a href="#" class="block py-1">ABOUT</a></li>
+      <li><a href="#" class="block py-1">PROGRAMS</a></li>
+      <li><a href="#" class="block py-1">RESOURCES</a></li>
+      <li><a href="#" class="block py-1">GET INVOLVED</a></li>
+      <li><a href="#" class="block py-1">IMPACT DATA</a></li>
+    </ul>
+  </nav>
 </header>
 
-<main id="top">
-<!-- IMAGE SLIDESHOW: add your NGO photos to the images/ folder and list them in the SLIDES array in the script at the bottom of this file. -->
-<div class="slideshow" id="ss" aria-roledescription="carousel" aria-label="HopeBridge photo slideshow">
- <button class="ss-btn ss-prev" id="ssPrev" aria-label="Previous image"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></button>
- <button class="ss-btn ss-next" id="ssNext" aria-label="Next image"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button>
- <div class="ss-dots" id="ssDots"></div>
-</div>
+<main>
+  <section class="mx-auto">
+    <div class="slideshow" id="ss" aria-roledescription="carousel" aria-label="HopeBridge photo slideshow">
+    <button class="ss-btn ss-prev" id="ssPrev" aria-label="Previous image"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></button>
+    <button class="ss-btn ss-next" id="ssNext" aria-label="Next image"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button>
+    <div class="ss-dots" id="ssDots"></div>
+  </section>
 
-<!-- HERO BACKGROUND: place your chosen image at images/hero-community.jpg, or change the URL in the .hero CSS rule. -->
-<div class="hero">
-  <div class="wrap">
-    <h1>Building a <em>Better</em> Future,<br> One Community at a Time.</h1>
-    <p>We believe every individual deserves access to opportunities, dignity, education, healthcare, and a better future. Through community-driven initiatives, we are working to create meaningful and lasting change.</p>
-     <div class="ctas"><a class="btn solid" href="#donate">Support our mission</a><a class="btn" href="#about">Learn more</a>
+  <section class="mx-auto max-w-[1140px] px-4 pt-16 md:pt-24">
+    <div class="hero">
+      <div class="wrap">
+        <h1 class="text-4xl mb-5 text-center font-light uppercase md:text-5xl" style="font-family:'Roboto',sans-serif">Building a <em style="color:var(--head)">Better</em> Future,<br> One Community at a Time.</h1>
+        <div class="mt-16 text-center">
+          <a href="#" class="inline-block rounded-t px-10 py-3 text-lg font-medium text-white" style="background:var(--head)">DONATE NOW</a>
+        </div>
+      </div>
     </div>
+  </section>
+
+  <section id="about" class="mx-auto max-w-[1140px] px-4 pt-16 md:pt-24">
+    <div class="mt-6 flex flex-col md:flex-row gap-10 pr-1 text-xl">
+      <div class="out wrap-two-one">
+        <h2 class="text-3xl mb-5 font-light uppercase md:text-4xl" style="font-family:'Roboto',sans-serif">About us</h2>
+        <p class="text-xl font-light md:text-2xl" style="font-family:'Roboto',sans-serif">
+          HopeBridge Foundation is a nonprofit organization committed to improving lives and strengthening communities through sustainable development, compassion, and collective action. We work alongside individuals, communities, volunteers, and partners to address challenges and create opportunities that empower people to thrive.
+        </p>
+        <div class="mt-10">
+          <a href="#" class="inline-block rounded-t px-10 py-3 text-sm font-medium text-white" style="background:var(--head)">ALL NEWS</a>
+        </div>
+      </div>
+
+      <div class="out" style="background-color: #000;">
+        <img src="images/slide-1.jpeg">
+      </div>
     </div>
-  </div>
+  </section>
 
-<section id="about">
-  <div class="wrap two">
-    <div class="wrap-two-one">
-      <h2 style="text-align:left">We are driven by the power of humanity.</h2>
-      <p style="color:var(--mut);font-size:20px">HopeBridge Foundation is a nonprofit organization committed to improving lives and strengthening communities through sustainable development, compassion, and collective action. We work alongside individuals, communities, volunteers, and partners to address challenges and create opportunities that empower people to thrive.</p><p style="font-weight:700;color:#000">Our mission is to make a difference that lasts.</p>
+
+  <section class="mx-auto max-w-[1140px] px-4 pb-24 pt-16 md:pt-24" aria-labelledby="newsTitle">
+    <h2 id="newsTitle" class="text-center text-3xl font-light uppercase md:text-4xl" style="font-family:'Roboto',sans-serif">News &amp; Events</h2>
+
+    <div class="mt-6 flex justify-end gap-6 pr-1 text-xl">
+      <button id="prev" aria-label="Previous story" class="px-1">
+        <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>
+      </button>
+      <button id="next" aria-label="Next story" class="px-1">
+      <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+      </button>
     </div>
 
-    <div>
-      <img src="images/slide-1.jpeg" style="width:100%; border-top-right-radius: 80px; border-bottom-left-radius: 80px;">
+    <div class="mt-8 overflow-hidden">
+      <ul id="track" class="flex items-start"></ul>
     </div>
-  </div>
-</section>
 
-<section class="video-section" id="our-work">
- <div class="wrap">
-  <h2>See Our <span>Work in Action</span></h2>
-  <p class="sub">Watch stories from the communities we serve and learn more about the work behind our mission.</p>
-  <div class="video-grid">
-   <div class="video-item">
-    <!-- Replace videos/community-outreach.mp4 with your own video file. -->
-    <video class="video-frame" controls playsinline poster="images/community-video-poster.jpg">
-     <source src="videos/community-outreach.mp4" type="video/mp4">
-     Your browser does not support the video tag.
-    </video>
-    <h3>Community Outreach</h3>
-    <p>A closer look at our outreach activities, community engagement, and the people behind our work.</p>
-   </div>
-   <div class="video-item">
-    <!-- Replace videos/impact-story.mp4 with your own video file. -->
-    <video class="video-frame" controls playsinline poster="images/impact-video-poster.jpg">
-     <source src="videos/impact-story.mp4" type="video/mp4">
-     Your browser does not support the video tag.
-    </video>
-    <h3>Stories of Impact</h3>
-    <p>Hear directly from people and communities about the difference that support can make.</p>
-   </div>
-  </div>
- </div>
-</section>
+    <div id="dots" class="mt-14 flex justify-center gap-3" role="group" aria-label="Choose story"></div>
 
-<section id="features"><div class="wrap">
- <h2>Our <span>Focus Areas</span></h2>
- <p class="sub">We focus on initiatives that support people, strengthen communities, and create lasting opportunities.</p>
- <div class="grid c3">
-  <div class="card"><div class="ic"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg></div><h3>Education & Empowerment</h3><p>Supporting children and young people with educational opportunities, learning resources, and pathways to a brighter future.</p></div>
-  <div class="card"><div class="ic"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="M9 12h6M12 9v6"/></svg></div><h3>Health & Wellbeing</h3><p>Promoting health awareness, basic healthcare access, and healthier communities through outreach and support.</p></div>
-  <div class="card"><div class="ic"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 10h18M5 10V6l7-4 7 4v4M5 10v10h14V10M9 14h6"/></svg></div><h3>Food & Community Support</h3><p>Providing assistance to vulnerable individuals and families facing difficult circumstances.</p></div>
-  <div class="card"><div class="ic"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20V2H6.5A2.5 2.5 0 0 0 4 4.5zM8 7h8M8 11h8M8 15h5"/></svg></div><h3>Skills & Livelihoods</h3><p>Helping individuals develop practical skills, build confidence, and create sustainable livelihoods.</p></div>
-  <div class="card"><div class="ic"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"/></svg></div><h3>Community Development</h3><p>Working alongside communities to identify local needs and support lasting, locally driven solutions.</p></div>
-  <div class="card"><div class="ic"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><h3>Volunteer & Partnerships</h3><p>Building a network of people and organizations committed to making a positive difference.</p></div> </div>
-</div></section>
-
-<section id="involved" class="alt">
-  <div class="wrap two">
-    <div>
-      <h2 style="text-align:left">MISSION</h2>
-      <p class="sub" style="text-align:left;margin-left:0">
-        Making a difference doesn't require extraordinary resources. It begins with a willingness to help.
-      </p>
+    <div class="mt-16 text-center">
+      <a href="#" class="inline-block rounded-t px-10 py-3 text-sm font-medium text-white" style="background:var(--head)">ALL NEWS</a>
     </div>
-    <div>
-      <h2 style="text-align:left">VISION</h2>
-      <p class="sub" style="text-align:left;margin-left:0">
-        Making a difference doesn't require extraordinary resources. It begins with a willingness to help.
-      </p>
+  </section>
+
+  <section id="contact" class="alt" class="mx-auto max-w-[1140px] px-4 pb-24 pt-16 md:pt-24">
+    <div class="wrap">
+    <h2 class="text-3xl text-center mb-5 font-light uppercase md:text-4xl" style="font-family:'Roboto',sans-serif">Get in touch</h2>
+      <p class="text-xl text-center font-light md:text-2xl" style="font-family:'Roboto',sans-serif">
+        Have a question, want to volunteer, partner with us, or learn more? 
+        <br>Send us a message.
+    <form class="form mt-5" id="cf">
+      <label class="f"><input placeholder="Full Name" required></label>
+      <label class="f"><input type="email" placeholder="Email" required></label>
+      <label class="f"><input type="tel" placeholder="Phone Number"></label>
+      <label class="f"><input placeholder="Organization (optional)"></label>
+      <div class="f t"><textarea placeholder="Your Message"></textarea></div>
+      <button class="inline-block rounded-t px-10 py-3 text-sm font-medium text-white" style="background:var(--head)" type="submit" id="sb">SEND</button>
+    </form>
     </div>
-  </div>
-</section>
+  </section>
 
-<section id="stories"><div class="wrap"><h2>Stories of <span>Change</span></h2><p class="sub">Every act of kindness creates a story. We celebrate the people, communities, and moments that inspire our work.</p><div class="grid c3"><div class="card"><div class="ic"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg></div><h3>A New Opportunity to Learn</h3><p>Discover how access to educational resources can help young learners pursue their dreams.</p></div><div class="card"><div class="ic"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/></svg></div><h3>Healthier Communities</h3><p>See how awareness, care, and community support can contribute to healthier lives.</p></div><div class="card"><div class="ic"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"/></svg></div><h3>Skills That Create Hope</h3><p>Explore how practical training and support can help people build confidence and livelihoods.</p></div></div></div></section>
-
-<section id="contact" class="alt"><div class="wrap">
- <h2>Get in <span>touch</span></h2><p class="sub">Have a question, want to volunteer, partner with us, or learn more? Send us a message.</p>
- <form class="form" id="cf">
-  <label class="f"><i><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></i><input placeholder="Full Name" required></label>
-  <label class="f"><i><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></i><input type="email" placeholder="Email" required></label>
-  <label class="f"><i><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></i><input type="tel" placeholder="Phone Number"></label>
-  <label class="f"><i><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 10h8M8 14h5"/></svg></i><input placeholder="Organization (optional)"></label>
-  <label class="f"><i><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 10h8M8 14h5"/></svg></i><input placeholder="Subject"></label>
-  <div class="f t"><textarea placeholder="Your Message"></textarea></div>
-  <button class="btn solid" type="submit" id="sb">Send Your Message</button>
- </form>
-</div></section>
-
-<!-- Replace impact statistics with verified organizational figures before publishing. -->
-<div class="trust" id="donate"><div class="wrap"><h2>Every contribution helps create a brighter future.</h2><p class="sub">Join us in supporting people, strengthening communities, and creating opportunities that last.</p><div class="stats"><div class="stat"><b>5,000+</b><span>Lives Reached</span></div><div class="stat"><b>120+</b><span>Volunteers</span></div><div class="stat"><b>35+</b><span>Community Projects</span></div><div class="stat"><b>15+</b><span>Communities Supported</span></div></div><div class="ctas" style="margin-top:36px"><a class="btn solid" href="#contact">Donate or Partner With Us</a></div></div></div>
 </main>
 
-<footer><div class="wrap">
- <div class="fg">
-  <div><div class="logo">HopeBridge</div><p>Working together to build stronger communities, create opportunities, and inspire hope.</p></div>
+<footer class="px-5 md:px-10"><div class="wrap">
+ <div class="fg mt-6 flex flex-col md:flex-row gap:6 md:gap-10 pr-1">
+  <div><div class="logo"><img src="images/hope-bridge-logo.png" class="max-w-[220px]">
+    </div><p class="mt-5">Working together to build stronger communities,<br> create opportunities, and inspire hope.</p></div>
   <div><h4>Explore</h4><a href="#about">About Us</a><a href="#features">Our Programs</a><a href="#our-work">Our Videos</a><a href="#stories">Impact Stories</a><a href="#involved">Get Involved</a></div>
   <div><h4>Contact</h4><a href="#contact">Contact Us</a><a href="#donate">Donate</a><a href="#involved">Volunteer</a></div>
  </div>
- <div class="copy">© 2026 HopeBridge Foundation. All rights reserved.</div>
+ <div class="copy">&copy; 2026 HopeBridge Foundation. All rights reserved.</div>
 </div></footer>
 
 <script>
-var bg=document.getElementById('bg'),mn=document.getElementById('mn');
-bg.onclick=function(){mn.classList.toggle('open')};
-mn.querySelectorAll('a').forEach(function(a){a.onclick=function(){mn.classList.remove('open')}});
-document.querySelectorAll('.q').forEach(function(q){
- var a=q.querySelector('.a');
- if(q.classList.contains('open'))a.style.maxHeight=a.scrollHeight+'px';
- q.querySelector('button').onclick=function(){
-  var o=q.classList.toggle('open');a.style.maxHeight=o?a.scrollHeight+'px':'0';
- };
-});
-document.getElementById('cf').onsubmit=function(e){e.preventDefault();var b=document.getElementById('sb');b.textContent='Message sent ✓';this.reset();setTimeout(function(){b.textContent='Send Your Message'},2500)};
+const stories=[
+ {t:"Annual Community Health Summit",by:"Programs",d:"November 30, 2026",g:"linear-gradient(135deg,#f2d8a7,#c98a3c)",l:"SUMMIT"},
+ {t:"Women's Cooperative Partners With Hope Bridge on Skills and Small Business Support",by:"Publications",d:"November 28, 2026",g:"linear-gradient(135deg,#3da36b,#d8b23a)",l:"WOMEN"},
+ {t:"Clean Water Project Reaches 40 New Villages",by:"Field Office",d:"November 21, 2026",g:"linear-gradient(135deg,#5ec1e8,#0b6aa6)",l:"WATER"},
+ {t:"Back-to-School Drive Supports 3,000 Children",by:"Education",d:"November 15, 2026",g:"linear-gradient(135deg,#f0a35e,#c9503c)",l:"SCHOOL"},
+ {t:"Volunteer Orientation Opens for January Cohort",by:"Volunteers",d:"November 10, 2026",g:"linear-gradient(135deg,#8c7ae6,#3d5fb5)",l:"VOLUNTEER"},
+ {t:"Emergency Food Relief Delivered After Flooding",by:"Response Team",d:"November 4, 2026",g:"linear-gradient(135deg,#7bb661,#2f6f4a)",l:"RELIEF"},
+ {t:"New Donor Report Published for 2025–2026",by:"Finance",d:"October 29, 2026",g:"linear-gradient(135deg,#9aa7b4,#3f5568)",l:"REPORT"},
+ {t:"Youth Leadership Camp Registration Is Open",by:"Youth",d:"October 22, 2026",g:"linear-gradient(135deg,#f06292,#7b3fa0)",l:"YOUTH"}
+];
+const track=document.getElementById('track'),dots=document.getElementById('dots');
+let i=0;
+const per=()=>innerWidth>=768?2:1;
+track.innerHTML=stories.map(s=>`
+ <li class="shrink-0 px-0 md:px-[15px]" data-slide>
+  <a href="#" class="block">
+   <div class="flex h-[240px] items-center justify-center rounded-md shadow md:h-[300px]" style="background:${s.g}">
+     <span class="brand text-4xl tracking-[0.2em] text-white drop-shadow md:text-5xl">${s.l}</span>
+   </div>
+   <div class="relative -mt-14 mx-4 rounded-md px-6 py-7 text-center md:mx-7" style="background:var(--card)">
+     <h3 class="text-lg font-light uppercase leading-snug tracking-[0.2em] md:text-xl" style="color:var(--accent)">${s.t}</h3>
+     <p class="meta mt-4 flex items-center justify-center gap-4 text-sm italic" style="color:var(--meta)">
+       <span>by&nbsp; ${s.by}</span><span class="h-4 w-px bg-current opacity-30"></span><span>${s.d}</span>
+     </p>
+   </div>
+  </a>
+ </li>`).join('');
+dots.innerHTML=stories.map((_,n)=>`<button class="dot h-3 w-3 rounded-full border-2" style="border-color:var(--accent)" aria-label="Story ${n+1}" data-i="${n}"></button>`).join('');
+function render(){
+  const p=per(),max=stories.length-p;
+  i=Math.max(0,Math.min(i,max));
+  track.querySelectorAll('[data-slide]').forEach(el=>el.style.width=(100/p)+'%');
+  track.style.transform=`translateX(-${i*(100/p)}%)`;
+  dots.querySelectorAll('.dot').forEach((d,n)=>d.setAttribute('aria-current',n===i));
+}
+document.getElementById('next').onclick=()=>{i=i>=stories.length-per()?0:i+1;render()};
+document.getElementById('prev').onclick=()=>{i=i<=0?stories.length-per():i-1;render()};
+dots.onclick=e=>{const b=e.target.closest('.dot');if(b){i=+b.dataset.i;render()}};
+addEventListener('resize',render);render();
+const mb=document.getElementById('menuBtn'),mn=document.getElementById('mobileNav');
+mb.onclick=()=>{const o=mn.classList.toggle('hidden');mb.setAttribute('aria-expanded',!o)};
 
 /* ---------- Slideshow ---------- */
 (function(){
  // 1) Put your image file names here (any number of images).
- var SLIDES=['images/slide-1.jpeg','images/slide-2.jpg','images/slide-3.jpg','images/slide-4.png'];
+ var SLIDES=['images/slide-1.jpg','images/slide-2.jpg','images/slide-3.jpg','images/slide-4.jpg'];
  // 2) Time each image stays on screen, in milliseconds (4000 = 4 seconds).
  var DELAY=4000;
  var FALLBACK=['#d62828','#1e5bd8','#f58a07','#000'];
