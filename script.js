@@ -44,7 +44,7 @@ mb.onclick=()=>{const o=mn.classList.toggle('hidden');mb.setAttribute('aria-expa
 /* ---------- Slideshow ---------- */
 (function(){
  // 1) Put your image file names here (any number of images).
- var SLIDES=['images/slide-1.jpg','images/slide-2.jpg','images/slide-3.jpg','images/slide-4.jpg'];
+ var SLIDES=['images/slide-1.JPG','images/slide-2.JPG','images/slide-3.JPG','images/slide-4.JPG'];
  // 2) Time each image stays on screen, in milliseconds (4000 = 4 seconds).
  var DELAY=4000;
  var FALLBACK=['#d62828','#1e5bd8','#f58a07','#000'];
